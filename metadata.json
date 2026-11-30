@@ -1,0 +1,16 @@
+{
+  "repo": "linkedin-profile-posts",
+  "actor": "deepmine/linkedin-profile-posts",
+  "homepage": "https://apify.com/deepmine/linkedin-profile-posts",
+  "description": "LinkedIn Profile Posts via Apify, with Python, Node.js, curl, MCP, and n8n examples.",
+  "topics": [
+    "linkedin-profile-posts",
+    "linkedin-profiles",
+    "social-listening",
+    "content-monitoring",
+    "apify-actor",
+    "apify-api",
+    "mcp-server",
+    "n8n-workflow"
+  ]
+}

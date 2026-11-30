@@ -1,0 +1,32 @@
+{
+  "type": "object",
+  "properties": {
+    "profileUrls": {
+      "type": "array"
+    },
+    "maxPosts": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100000
+    },
+    "postedLimit": {
+      "type": "string",
+      "enum": [
+        "any",
+        "1h",
+        "24h",
+        "week",
+        "month",
+        "3months",
+        "6months",
+        "year"
+      ]
+    },
+    "includeReposts": {
+      "type": "boolean"
+    }
+  },
+  "required": [],
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "additionalProperties": false
+}

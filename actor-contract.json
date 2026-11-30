@@ -1,0 +1,64 @@
+{
+  "actor": "deepmine/linkedin-profile-posts",
+  "verifiedOnUtc": "2026-11-30",
+  "source": "public API",
+  "inputFields": [
+    "profileUrls",
+    "maxPosts",
+    "postedLimit",
+    "includeReposts"
+  ],
+  "outputFields": {
+    "profileUrl": {
+      "type": "string"
+    },
+    "authorName": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "postUrl": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "text": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "postedDate": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "isRepost": {
+      "type": "boolean"
+    },
+    "source": {
+      "type": "string"
+    }
+  },
+  "events": [
+    {
+      "key": "apify-default-dataset-item",
+      "name": "Post",
+      "description": "One LinkedIn post delivered to the dataset, charged once per run.",
+      "usdPerEvent": {
+        "FREE": "0.00119",
+        "BRONZE": "0.00099",
+        "SILVER": "0.00089",
+        "GOLD": "0.00079",
+        "PLATINUM": "0.00079",
+        "DIAMOND": "0.00079"
+      },
+      "oneTime": false
+    }
+  ],
+  "defaultBuild": "1.3.4",
+  "pricingEffectiveSince": "2026-11-11T17:23:41.108Z"
+}
