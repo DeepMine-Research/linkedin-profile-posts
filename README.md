@@ -49,7 +49,7 @@ Pricing checked on 2026-11-30 UTC. Prices are in USD per 1,000 events. Your Apif
 
 | Event | FREE | BRONZE | SILVER | GOLD | PLATINUM | DIAMOND | When charged |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |
-| Post | $1.19 | $0.99 | $0.89 | $0.79 | $0.79 | $0.79 | One LinkedIn post delivered to the dataset, charged once per run. |
+| Post | $0.66 | $0.59 | $0.55 | $0.49 | $0.49 | $0.49 | One LinkedIn post delivered to the dataset, charged once per run. |
 
 ## SDK examples
 
